@@ -1,0 +1,23 @@
+#the mod name as displayed in-game
+displayName: "Cindustry"
+
+#the internal name of your mod
+name: "cindustry"
+
+#your name
+author: "Eyjafjalla"
+
+#the fully qualified main class of the mod
+main: "mod.cindustry"
+
+#the mod description as seen in the mod dialog
+description: "A Mindustry Mod About Chemcial-industry"
+
+#the mod version
+version: 26.1
+
+#the minimum game build required to run this mod
+minGameVersion: 154.3
+
+#this is a java mod
+java: true
